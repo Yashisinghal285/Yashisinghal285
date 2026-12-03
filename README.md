@@ -1,11 +1,11 @@
-<!-- ======================= HEADER ======================= -->
+<!-- ======================= HERO HEADER ======================= -->
 
 <p align="center">
-  <img src="./assets/header.svg" alt="Yashi Singhal Header" width="100%" />
+  <img src="./assets/header.svg" alt="Yashi Singhal Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=650&lines=SYSTEM+INITIALIZED...;UNIT%3A+YASHI+%7C+ROLE%3A+SOFTWARE+DEVELOPER;CORE%3A+JAVA+%7C+GO+%7C+TYPESCRIPT+%7C+CLOUD+NATIVE;STATUS%3A+OPEN+FOR+OPPORTUNITIES" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=SYSTEM+INITIALIZED+%E2%80%94+UNIT+YS-01+ONLINE;BACKEND+ENGINEER+%7C+JAVA+%E2%80%A2+GO+%E2%80%A2+TYPESCRIPT;CNCF+%26+APACHE+OPEN+SOURCE+CONTRIBUTOR;SHIPPING+RELIABLE+DISTRIBUTED+%26+OBSERVABLE+SYSTEMS" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,6 +20,14 @@
   </a>
 </p>
 
+<br>
+
+<!-- ======================= OSS IMPACT DASHBOARD ======================= -->
+
+<p align="center">
+  <img src="./assets/impact.svg" alt="Open Source Impact Metrics" width="100%" />
+</p>
+
 ---
 
 <!-- ======================= UNIT PROFILE ======================= -->
@@ -28,166 +36,106 @@
 
 <table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="60%" valign="middle">
 
 ```yaml
 unit_designation: Yashi Singhal
 class: Software Developer & Open Source Contributor
 core_languages: [Java, TypeScript, Go, JavaScript]
 secondary_systems: [Python, SQL]
-specializations: [Backend Systems, GenAI Observability, Policy Engines, Distributed Tracing]
-status: ACTIVE — Open to SDE & Mentorship roles
-origin: BCA Graduate, 2026
-contributions: [CNCF (OpenTelemetry, Meshery / Layer5), Apache Maven, Apicurio, AsyncAPI]
-current_directive: >
-  Architect resilient backend services in Java & Go, implement standard
-  observability for modern GenAI stacks, and scale high-impact
-  cloud-native open source infrastructure.
+focus_areas:
+  - Backend Systems & APIs (Java / Go)
+  - GenAI Observability (OpenTelemetry SemConv)
+  - Cloud-Native Policy Engines & CI/CD (Meshery / Layer5)
+status: ACTIVE — Open to LFX / GSoC / SDE Roles
+education: BCA Graduate, 2026
+ecosystem: [CNCF, Apache Software Foundation, Linux Foundation]
 ```
 
 </td>
-<td width="40%" valign="top">
-
-```text
-        ___________
-       /           \
-      |   O     O   |
-      |      ▽      |
-       \___________/
-        |    |    |
-      __|____|____|__
-     |  MODEL: YS-01 |
-     |  ROLE: DEV    |
-     |_______________|
-          |     |
-        [■]     [■]
-```
-
+<td width="40%" align="center" valign="middle">
+  <img src="./assets/unit-card.svg" alt="YS-01 Unit Avatar" width="290" />
 </td>
 </tr>
 </table>
 
 ---
 
-<!-- ======================= FEATURED CONTRIBUTIONS ======================= -->
+<!-- ======================= OPEN SOURCE HIGHLIGHTS ======================= -->
 
-## 🌌 Featured Open Source Contributions
+## 🌌 Open Source Engineering Highlights
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CNCF-CONTRIBUTOR-0086FF?style=for-the-badge&logo=cncf&logoColor=white&labelColor=0D1117" alt="CNCF Contributor"/>
-  <img src="https://img.shields.io/badge/MESHERY%20%2F%20LAYER5-CONTRIBUTOR-00B39F?style=for-the-badge&logo=meshery&logoColor=white&labelColor=0D1117" alt="Meshery / Layer5 Contributor"/>
-  <img src="https://img.shields.io/badge/APACHE-CONTRIBUTOR-D22128?style=for-the-badge&logo=apache&logoColor=white&labelColor=0D1117" alt="Apache Contributor"/>
-  <img src="https://img.shields.io/badge/OPENTELEMETRY-GENAI-00F0FF?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=0D1117" alt="OpenTelemetry GenAI"/>
+  <img src="https://img.shields.io/badge/CNCF-CONTRIBUTOR-0086FF?style=for-the-badge&logo=cncf&logoColor=white&labelColor=0D1117" alt="CNCF"/>
+  <img src="https://img.shields.io/badge/OPENTELEMETRY-OBSERVABILITY-00F0FF?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=0D1117" alt="OpenTelemetry"/>
+  <img src="https://img.shields.io/badge/MESHERY%20%2F%20LAYER5-CLOUD%20NATIVE-00B39F?style=for-the-badge&logo=meshery&logoColor=white&labelColor=0D1117" alt="Meshery"/>
+  <img src="https://img.shields.io/badge/APACHE%20MAVEN-JAVA%20CORE-D22128?style=for-the-badge&logo=apache&logoColor=white&labelColor=0D1117" alt="Apache Maven"/>
+  <img src="https://img.shields.io/badge/ASYNCAPI-LINUX%20FOUNDATION-7B61FF?style=for-the-badge&logo=asyncapi&logoColor=white&labelColor=0D1117" alt="AsyncAPI"/>
 </p>
 
 <br>
 
-<table>
-  <thead>
-    <tr>
-      <th>Organization / Repo</th>
-      <th>PR / Contribution</th>
-      <th>Key Impact / Highlights</th>
-      <th>Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Apache Maven</b><br><code>apache/maven</code></td>
-      <td><a href="https://github.com/apache/maven/pull/13585"><b>#13585: Migrate Event Loggers to Maven 4 API</b></a></td>
-      <td>Migrated core Maven event loggers to the Maven 4 API (#13467).</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>Apache Maven</b><br><code>apache/maven</code></td>
-      <td><a href="https://github.com/apache/maven/pull/13447"><b>#13447: Fix JVM stderr notices into jvm.config</b></a></td>
-      <td>Resolved core Maven 4 startup bug (#13405) by filtering out JVM stderr notices from config files.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>OpenTelemetry</b><br><code>open-telemetry/opentelemetry-js-contrib</code></td>
-      <td><a href="https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3740"><b>#3740: Native OTel Log Levels in Winston</b></a></td>
-      <td>Supported native OpenTelemetry log levels and custom severity mapping in Winston logger instrumentation.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>OpenTelemetry</b><br><code>open-telemetry/opentelemetry-js-contrib</code></td>
-      <td><a href="https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3776"><b>#3776: Winston Transport Peer Dependency</b></a></td>
-      <td>Added <code>@opentelemetry/winston-transport</code> as peer dependency to resolve runtime package resolution.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>OpenTelemetry</b><br><code>open-telemetry/opentelemetry-js-contrib</code></td>
-      <td><a href="https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3737"><b>#3737: Undici Network Protocol Version</b></a></td>
-      <td>Added <code>network.protocol.version</code> semantic convention attribute tracking on Undici HTTP client spans.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>Layer5</b><br><code>layer5io/docs</code> &amp; <code>getnighthawk</code></td>
-      <td>
-        <a href="https://github.com/layer5io/docs/pull/1367"><b>#1367: Mobile Search Bar Fix</b></a><br>
-        <a href="https://github.com/layer5io/getnighthawk/pull/381"><b>#381: Search Query Update</b></a><br>
-        <a href="https://github.com/layer5io/docs/pull/1241"><b>#1241: Email Verification Docs</b></a>
-      </td>
-      <td>Fixed responsive header/search clipping on mobile viewports and improved docs &amp; community search.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>Apicurio Registry</b><br><code>Apicurio/apicurio-registry</code></td>
-      <td>
-        <a href="https://github.com/Apicurio/apicurio-registry/pull/10150"><b>#10150: REST Exception Mapper Refactor</b></a><br>
-        <a href="https://github.com/Apicurio/apicurio-registry/pull/10071"><b>#10071: UI SDK Client Refactor</b></a>
-      </td>
-      <td>Resolved API surface once across REST exception mappers (Java) and migrated UI requests to generated SDK client.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>Kiota Java Extra</b><br><code>kiota-community/kiota-java-extra</code></td>
-      <td>
-        <a href="https://github.com/kiota-community/kiota-java-extra/pull/395"><b>#395: Jackson getChildNode Null Fix</b></a><br>
-        <a href="https://github.com/kiota-community/kiota-java-extra/pull/394"><b>#394: UTC Timestamp Fallback</b></a>
-      </td>
-      <td>Fixed Jackson serialization edge cases for missing properties and offset-less timestamps in Java.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>AsyncAPI &amp; p5.js</b><br><code>asyncapi/generator</code> · <code>processing/p5.js</code></td>
-      <td>
-        <a href="https://github.com/asyncapi/generator/pull/2264"><b>#2264: Approved-Issue CI Gate</b></a><br>
-        <a href="https://github.com/processing/p5.js/pull/8965"><b>#8965: p5.strands Docs &amp; Examples</b></a>
-      </td>
-      <td>Automated PR issue-approval checks in GitHub Actions and authored color function examples for p5.js.</td>
-      <td>🟣 <b>Merged</b></td>
-    </tr>
-    <tr>
-      <td><b>Meshery</b><br><code>meshery/meshery</code></td>
-      <td><a href="https://github.com/meshery/meshery/pull/22147"><b>#22147: Go Policy Engine RBAC Fix</b></a></td>
-      <td>Anchored selector kind regex matching in Go policy engine to prevent duplicate &amp; cross-scope ghost relationships.</td>
-      <td>🟢 In Review</td>
-    </tr>
-    <tr>
-      <td><b>OpenTelemetry</b><br><code>open-telemetry/opentelemetry-js-contrib</code></td>
-      <td><a href="https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3865"><b>#3865: Add TanStack AI Middleware</b></a></td>
-      <td>Implemented GenAI semantic conventions (agent, chat, tool spans) with native ESM loader and concurrency-safe wrapping.</td>
-      <td>🟢 In Review</td>
-    </tr>
-    <tr>
-      <td><b>Apicurio Registry</b><br><code>Apicurio/apicurio-registry</code></td>
-      <td><a href="https://github.com/Apicurio/apicurio-registry/pull/10417"><b>#10417: Jandex Test Index Fix</b></a></td>
-      <td>Prevented concurrent integration-test Jandex index corruption in Quarkus test sources.</td>
-      <td>🟢 In Review</td>
-    </tr>
-    <tr>
-      <td><b>Layer5</b><br><code>layer5io/docs</code> &amp; <code>getnighthawk</code></td>
-      <td>
-        <a href="https://github.com/layer5io/docs/pull/1274"><b>#1274: Accessible Image Modal</b></a><br>
-        <a href="https://github.com/layer5io/getnighthawk/pull/378"><b>#378: PR Preview Retention CI</b></a>
-      </td>
-      <td>Added WCAG keyboard/focus management for image modals and automated gh-pages PR preview pruning.</td>
-      <td>🟢 Approved / In Review</td>
-    </tr>
-  </tbody>
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+### 🔭 OpenTelemetry
+**`CNCF Graduated`**
+- Authored **TanStack AI middleware** emitting GenAI SemConv spans with concurrency-safe `WeakMap` wrapping ([`#3865`](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3865))
+- Shipped **Winston** native OTel log levels & transport support ([`#3740`](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3740), [`#3776`](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3776))
+- Added **Undici** `network.protocol.version` span attributes ([`#3737`](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3737))
+
+</td>
+<td width="33%" valign="top">
+
+### 🕸️ Meshery & Layer5
+**`CNCF · Cloud Native`**
+- Fixed cross-scope RBAC ghost relationships in **Go policy engine** via anchored regex matching ([`#22147`](https://github.com/meshery/meshery/pull/22147))
+- Engineered **WCAG keyboard & focus-trap** accessibility for image modals ([`#1274`](https://github.com/layer5io/docs/pull/1274))
+- Automated **CI preview pruning** & fixed mobile search viewport clipping ([`#378`](https://github.com/layer5io/getnighthawk/pull/378), [`#1367`](https://github.com/layer5io/docs/pull/1367), [`#381`](https://github.com/layer5io/getnighthawk/pull/381))
+
+</td>
+<td width="34%" valign="top">
+
+### ☕ Apache Maven & Apicurio
+**`Java · Quarkus · Ecosystem`**
+- Migrated core **Maven 4 event loggers** to the v4 API ([`#13585`](https://github.com/apache/maven/pull/13585))
+- Resolved Maven 4 `jvm.config` stderr capture startup bug ([`#13447`](https://github.com/apache/maven/pull/13447))
+- Refactored **Apicurio Registry** REST mappers & UI SDK client ([`#10150`](https://github.com/Apicurio/apicurio-registry/pull/10150), [`#10071`](https://github.com/Apicurio/apicurio-registry/pull/10071)) & fixed **Kiota** Jackson edge cases ([`#395`](https://github.com/kiota-community/kiota-java-extra/pull/395), [`#394`](https://github.com/kiota-community/kiota-java-extra/pull/394))
+
+</td>
+</tr>
 </table>
+
+<details>
+<summary><b>📂 View Complete Pull Request Ledger (Merged &amp; Active Reviews)</b></summary>
+<br>
+
+| Organization / Repo | Pull Request | Scope / Summary | Status |
+| :--- | :--- | :--- | :--- |
+| `apache/maven` | [**#13585**](https://github.com/apache/maven/pull/13585) | Migrate event loggers to Maven 4 API (`#13467`) | 🟣 **Merged** |
+| `apache/maven` | [**#13447**](https://github.com/apache/maven/pull/13447) | Prevent JVM stderr notices from entering `jvm.config` (`#13405`) | 🟣 **Merged** |
+| `open-telemetry/opentelemetry-js-contrib` | [**#3740**](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3740) | Support native OTel log levels & severity mapping in Winston | 🟣 **Merged** |
+| `open-telemetry/opentelemetry-js-contrib` | [**#3776**](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3776) | Add `@opentelemetry/winston-transport` peer dependency | 🟣 **Merged** |
+| `open-telemetry/opentelemetry-js-contrib` | [**#3737**](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3737) | Set `network.protocol.version` on Undici client spans | 🟣 **Merged** |
+| `layer5io/docs` | [**#1367**](https://github.com/layer5io/docs/pull/1367) | Fix search bar & toggle clipping on mobile viewports | 🟣 **Merged** |
+| `layer5io/getnighthawk` | [**#381**](https://github.com/layer5io/getnighthawk/pull/381) | Include `blowhorn-ai` in help-wanted search query | 🟣 **Merged** |
+| `layer5io/docs` | [**#1241**](https://github.com/layer5io/docs/pull/1241) | Clarify email verification workflow in docs | 🟣 **Merged** |
+| `Apicurio/apicurio-registry` | [**#10150**](https://github.com/Apicurio/apicurio-registry/pull/10150) | Resolve API surface once across REST exception mappers | 🟣 **Merged** |
+| `Apicurio/apicurio-registry` | [**#10071**](https://github.com/Apicurio/apicurio-registry/pull/10071) | Use generated SDK client for artifact version content requests | 🟣 **Merged** |
+| `kiota-community/kiota-java-extra` | [**#395**](https://github.com/kiota-community/kiota-java-extra/pull/395) | Return `null` in `getChildNode` when property is missing | 🟣 **Merged** |
+| `kiota-community/kiota-java-extra` | [**#394**](https://github.com/kiota-community/kiota-java-extra/pull/394) | Fallback to UTC for timestamps without offset | 🟣 **Merged** |
+| `asyncapi/generator` | [**#2264**](https://github.com/asyncapi/generator/pull/2264) | Enforce `'Approved Issue'` governance check in PR CI workflow | 🟣 **Merged** |
+| `processing/p5.js` | [**#8965**](https://github.com/processing/p5.js/pull/8965) | Add `p5.strands` documentation & examples for color functions | 🟣 **Merged** |
+| `meshery/meshery` | [**#22147**](https://github.com/meshery/meshery/pull/22147) | Fix duplicate & cross-scope RBAC matching in Go policy engine | 🟢 In Review |
+| `open-telemetry/opentelemetry-js-contrib` | [**#3865**](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3865) | Add `@opentelemetry/tanstack-ai` middleware (`#3668`) | 🟢 In Review |
+| `Apicurio/apicurio-registry` | [**#10417**](https://github.com/Apicurio/apicurio-registry/pull/10417) | Fix concurrent Jandex test index race in Quarkus integration tests | 🟢 In Review |
+| `layer5io/docs` | [**#1274**](https://github.com/layer5io/docs/pull/1274) | Make image modal keyboard-accessible with focus management | 🟢 Approved / Review |
+| `layer5io/getnighthawk` | [**#378**](https://github.com/layer5io/getnighthawk/pull/378) | Automate `gh-pages` PR preview pruning & retention CI | 🟢 Approved / Review |
+| `meshery/meshery` | [**#22092**](https://github.com/meshery/meshery/pull/22092) | Add PR peer review guide & collaborative review workflow | 🟢 In Review |
+| `meshery/meshery` | [**#22039**](https://github.com/meshery/meshery/pull/22039) | Design 3-Tier Kubernetes Web Application pattern | 🟢 In Review |
+
+</details>
 
 ---
 
@@ -196,7 +144,7 @@ current_directive: >
 ## ⚙️ Core Systems & Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,go,ts,js,react,nextjs,postgres,mysql,fastapi,git,github,idea,vscode&perline=7" alt="Skill Icons"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,go,ts,js,react,nextjs,postgres,mysql,fastapi,docker,git,github,vscode&perline=7" alt="Skill Icons"/>
 </p>
 
 <br>
@@ -204,33 +152,40 @@ current_directive: >
 <p align="center">
   <img src="https://img.shields.io/badge/JAVA-PRIMARY-00F0FF?style=for-the-badge&logo=openjdk&logoColor=000000&labelColor=0D1117" alt="Java"/>
   <img src="https://img.shields.io/badge/GO-BACKEND%20%26%20CLI-00F0FF?style=for-the-badge&logo=go&logoColor=000000&labelColor=0D1117" alt="Go"/>
-  <img src="https://img.shields.io/badge/TYPESCRIPT-ADVANCED-00F0FF?style=for-the-badge&logo=typescript&logoColor=000000&labelColor=0D1117" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/SPRING%20BOOT-BACKEND-00F0FF?style=for-the-badge&logo=spring&logoColor=000000&labelColor=0D1117" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/OPENTELEMETRY-OBSERVABILITY-00F0FF?style=for-the-badge&logo=opentelemetry&logoColor=000000&labelColor=0D1117" alt="OpenTelemetry"/>
+  <img src="https://img.shields.io/badge/TYPESCRIPT-INSTRUMENTATION-00F0FF?style=for-the-badge&logo=typescript&logoColor=000000&labelColor=0D1117" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/SPRING%20BOOT-APIS-00B39F?style=for-the-badge&logo=spring&logoColor=000000&labelColor=0D1117" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/KUBERNETES-CLOUD%20NATIVE-00B39F?style=for-the-badge&logo=kubernetes&logoColor=000000&labelColor=0D1117" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/POSTGRESQL-DATA%20LAYER-00F0FF?style=for-the-badge&logo=postgresql&logoColor=000000&labelColor=0D1117" alt="PostgreSQL"/>
 </p>
 
 ---
 
-<!-- ======================= ACTIVE MISSIONS / PROJECTS ======================= -->
+<!-- ======================= FEATURED PROJECTS ======================= -->
 
-## 🚀 Featured Personal Projects
+## 🚀 Featured Engineering Builds
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### 🛰️ ClientFlow CRM
-Full-stack CRM control center for managing enterprise leads, contacts, accounts, deals, and sales pipelines with real-time updates.
+> Full-stack enterprise CRM control center for managing leads, contacts, accounts, deals, and real-time sales pipelines.
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `TailwindCSS`
+- Designed modular REST contracts & relational schemas for multi-entity tracking
+- Built responsive pipeline UI with type-safe API integration
+
+`Next.js` · `TypeScript` · `FastAPI` · `PostgreSQL` · `TailwindCSS`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📡 NeuroTrade
-A market intelligence platform aggregating company filings, real-time news streams, and analytical data for streamlined investment research.
+> Market intelligence platform aggregating company filings, live news streams, and structured financial insights.
 
-`TypeScript` `APIs` `React` `FastAPI` `PostgreSQL`
+- Built asynchronous data aggregation pipelines for real-time research feeds
+- Structured interactive analytics views for streamlined screening
+
+`TypeScript` · `React` · `FastAPI` · `PostgreSQL` · `REST APIs`
 
 </td>
 </tr>
@@ -240,10 +195,10 @@ A market intelligence platform aggregating company filings, real-time news strea
 
 <!-- ======================= TELEMETRY ======================= -->
 
-## 📊 Telemetry
+## 📊 Live GitHub Telemetry
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yashisinghal285&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF" alt="GitHub Streak Stats"/>
+  <img src="https://streak-stats.demolab.com?user=Yashisinghal285&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF" alt="GitHub Streak Stats"/>
 </p>
 
 <p align="center">
@@ -254,15 +209,15 @@ A market intelligence platform aggregating company filings, real-time news strea
 
 <!-- ======================= FLIGHT PATH ======================= -->
 
-## 🧭 Flight Path & Philosophy
+## 🧭 Engineering Ethos
 
 <p align="center">
-🌱 <b>Learn</b> &nbsp;→&nbsp; 💻 <b>Build</b> &nbsp;→&nbsp; 🐛 <b>Debug</b> &nbsp;→&nbsp; 🔀 <b>Contribute</b> &nbsp;→&nbsp; 🚀 <b>Improve</b>
+  🌱 <b>Read Source</b> &nbsp;→&nbsp; 🔍 <b>Trace Root Cause</b> &nbsp;→&nbsp; 🧪 <b>Write Regression Tests</b> &nbsp;→&nbsp; 🔀 <b>Ship Upstream</b> &nbsp;→&nbsp; 🚀 <b>Iterate</b>
 </p>
 
 <br>
 
-> **"Build more than you talk. Read code written by others. Don't fear difficult codebases. Every contribution is a stepping stone."**
+> *"Don't fear massive codebases — read the tests, trace the invariants, and ship clean patches that maintainers love reviewing."*
 
 ---
 
@@ -273,5 +228,5 @@ A market intelligence platform aggregating company filings, real-time news strea
 </p>
 
 <p align="center">
-  <sub>⚡ End of transmission — thanks for stopping by.</sub>
+  <sub>⚡ UNIT YS-01 // End of transmission — open to LFX, GSoC &amp; Backend/Cloud-Native collaborations.</sub>
 </p>
